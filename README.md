@@ -18,13 +18,13 @@
 <table>
   <tr>
     <td align="center"><img src="1.png" width="220"><br>首页</td>
-    <td align="center"><img src="2.png" width="220"><br>服务页</td>
-    <td align="center"><img src="3.png" width="220"><br>陪诊员</td>
+    <td align="center"><img src="2.png" width="220"><br>陪诊员</td>
+    <td align="center"><img src="3.png" width="220"><br>订单页</td>
   </tr>
   <tr>
-    <td align="center"><img src="4.png" width="220"><br>订单页</td>
-    <td align="center"><img src="5.png" width="220"><br>订单详情</td>
-    <td align="center"><img src="6.png" width="220"><br>我的</td>
+    <td align="center"><img src="4.png" width="220"><br>我的</td>
+    <td align="center"><img src="5.png" width="220"><br>服务页</td>
+    <td align="center"><img src="6.png" width="220"><br>订单详情</td>
   </tr>
 </table>
 
