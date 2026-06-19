@@ -1,0 +1,29 @@
+# WeChat DevTools local config
+project.private.config.json
+
+# Local scripts and generated files
+start-admin-localhost.cmd
+make_defense_ppt_doc.py
+_docx_render_check/
+_archive/
+
+# Backups
+*.bak
+*.backup
+*.tmp
+
+# Dependencies / build output
+node_modules/
+miniprogram_npm/
+dist/
+build/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Sensitive local notes and presentation materials
+用户信息.txt
+*.srt

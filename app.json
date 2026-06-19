@@ -1,0 +1,71 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/auth-login/index",
+    "pages/auth-register/index",
+    "pages/messages/index",
+    "pages/profile-edit/index",
+    "pages/favorites/index",
+    "pages/invite-center/index",
+    "pages/invite-code/index",
+    "pages/patients/index",
+    "pages/patient-form/index",
+    "pages/companion-join/index",
+    "pages/settings/index",
+    "pages/home/index",
+    "pages/medical-escort/index",
+    "pages/companion/index",
+    "pages/companion-detail/index",
+    "pages/hospitals/index",
+    "pages/order/index",
+    "pages/my/index",
+    "pages/order-create/index",
+    "pages/order-detail/index",
+    "pages/payment-success/index",
+    "pages/review/index",
+    "pages/complaint/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "\u533b\u8def\u540c\u884c",
+    "navigationBarBackgroundColor": "#F5F7FB",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5F7FB"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "\u7528\u4e8e\u83b7\u53d6\u60a8\u7684\u5f53\u524d\u57ce\u5e02\uff0c\u63d0\u4f9b\u66f4\u5408\u9002\u7684\u966a\u8bca\u670d\u52a1"
+    }
+  },
+  "tabBar": {
+    "color": "#667085",
+    "selectedColor": "#1664FF",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "\u9996\u9875",
+        "iconPath": "assets/tabbar/home.png",
+        "selectedIconPath": "assets/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/companion/index",
+        "text": "\u966a\u8bca\u5458",
+        "iconPath": "assets/tabbar/companion.png",
+        "selectedIconPath": "assets/tabbar/companion-active.png"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "text": "\u8ba2\u5355",
+        "iconPath": "assets/tabbar/order.png",
+        "selectedIconPath": "assets/tabbar/order-active.png"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "text": "\u6211\u7684",
+        "iconPath": "assets/tabbar/my.png",
+        "selectedIconPath": "assets/tabbar/my-active.png"
+      }
+    ]
+  }
+}
